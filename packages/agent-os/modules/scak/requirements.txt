@@ -39,7 +39,7 @@ streamlit==1.41.0  # For telemetry dashboard
 jupyter==1.1.1  # For interactive notebooks
 
 # LangChain Integration
-langchain==0.3.14  # For LangChain integration
+langchain==0.3.30  # For LangChain integration
 langchain-core==1.2.11  # CVE fix: SSRF via image_url token counting
 
 # Distributed Computing (uncomment as needed)
